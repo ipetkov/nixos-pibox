@@ -2,7 +2,7 @@
   description = "NixOS support for pibox hardware";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
 
     flake-compat = {
       url = "github:edolstra/flake-compat";
